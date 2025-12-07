@@ -1,0 +1,228 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Block Strategy Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: #333;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .header {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 2.5em;
+      color: #f5576c;
+      margin-bottom: 8px;
+    }
+    .header p {
+      color: #666;
+      font-size: 1.1em;
+    }
+    .nav-buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-buttons a {
+      padding: 10px 20px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .nav-buttons a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(245, 87, 108, 0.4);
+    }
+    .nav-buttons a.secondary {
+      background: #f0f0f0;
+      color: #f5576c;
+    }
+    .nav-buttons a.secondary:hover {
+      background: #e0e0e0;
+    }
+    .tabs {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+      margin-bottom: 30px;
+    }
+    .tab-buttons {
+      display: flex;
+      border-bottom: 2px solid #f0f0f0;
+      background: #fafafa;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 16px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1.05em;
+      color: #666;
+      transition: all 0.3s ease;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+    }
+    .tab-btn.active {
+      color: #f5576c;
+      border-bottom-color: #f5576c;
+      background: white;
+    }
+    .tab-btn:hover {
+      color: #f5576c;
+    }
+    .tab-content { display: none; padding: 30px; }
+    .tab-content.active { display: block; }
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    .results-table th {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 12px;
+      text-align: left;
+      font-weight: 600;
+    }
+    .results-table td {
+      padding: 12px;
+      border-bottom: 1px solid #eee;
+    }
+    .results-table tbody tr:hover {
+      background: #fff5f7;
+    }
+    .download-links {
+      display: flex;
+      gap: 12px;
+      margin: 20px 0;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .download-links a {
+      padding: 8px 16px;
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.95em;
+      transition: all 0.3s ease;
+    }
+    .download-links a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(245, 87, 108, 0.4);
+    }
+    .back-link {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #f0f0f0;
+      color: #f5576c;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin-top: 20px;
+    }
+    .back-link:hover {
+      background: #e0e0e0;
+    }
+    hr {
+      margin: 40px 0;
+      border: none;
+      height: 1px;
+      background: #eee;
+    }
+    footer {
+      text-align: center;
+      color: white;
+      margin-top: 40px;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🧩 Order Block (OB) Strategy</h1>
+      <p>Advanced price action detection & backtest results</p>
+    </div>
+
+    <div class="nav-buttons">
+      <a href="/">← Back to Dashboard</a>
+      <a href="/strategy/ichimoku_v1" class="secondary">Ichimoku</a>
+      <a href="/strategy/ob_refined_v1" class="secondary">OB Refined</a>
+    </div>
+
+    <div class="tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-tab="forex">💱 Forex</button>
+        <button class="tab-btn" data-tab="stock">📈 Stocks</button>
+        <button class="tab-btn" data-tab="commodity">⛏️ Commodities</button>
+      </div>
+
+      <div id="tab-forex" class="tab-content active">
+        <h2>Forex Backtest Results</h2>
+        <div class="download-links">
+          {% if forex_csv %}<a href="/chart/{{ forex_csv }}" download>📥 Download Forex CSV</a>{% endif %}
+        </div>
+        {{ forex_table|safe }}
+      </div>
+
+      <div id="tab-stock" class="tab-content">
+        <h2>Stock Backtest Results</h2>
+        <div class="download-links">
+          {% if ob_stock_csv %}<a href="/chart/{{ ob_stock_csv }}" download>📥 Download OB Stock CSV</a>{% endif %}
+        </div>
+        {{ stock_table|safe }}
+      </div>
+
+      <div id="tab-commodity" class="tab-content">
+        <h2>Commodity Backtest Results</h2>
+        <div class="download-links">
+          {% if ob_commodity_csv %}<a href="/chart/{{ ob_commodity_csv }}" download>📥 Download OB Commodity CSV</a>{% endif %}
+        </div>
+        {{ commodity_table|safe }}
+      </div>
+    </div>
+
+    <hr>
+    <a href="/" class="back-link">← Back to Dashboard</a>
+
+    <footer>
+      🧩 Order Block Strategy Dashboard • Powered by Flask & Backtesting.py
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

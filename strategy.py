@@ -29,6 +29,7 @@ class SignalStrategy(Strategy):
     # Strategy parameters (can be optimized)
     atr_mult_sl: float = 1.5   # stop-loss distance = ATR * atr_mult_sl
     rr_mult_tp: float = 2.0    # take-profit distance = SL distance * rr_mult_tp
+    verbose: bool = False
 
     def init(self):
         """
@@ -96,6 +97,7 @@ class SimpleSignalStrategy(Strategy):
     # Strategy parameters
     atr_mult_sl: float = 1.5
     rr_mult_tp: float = 2.0
+    verbose: bool = False
 
     def init(self):
         """Initialize strategy."""

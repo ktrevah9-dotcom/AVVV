@@ -12,6 +12,7 @@ Demonstrates:
 
 from ichimoku_strategy import create_ichimoku_strategy
 from rsi_strategy import create_rsi_strategy
+from ob_strategy import create_ob_refined_strategy
 from backtest_runner import (
     run_backtest_with_custom_strategy,
     run_all_pairs_with_strategy,
@@ -93,6 +94,7 @@ def demo_registry():
     registry.register('ichimoku_v1', create_ichimoku_strategy())
     registry.register('ichimoku_v2', create_ichimoku_strategy(ema_length=50))
     registry.register('rsi_v1', create_rsi_strategy())
+    registry.register('ob_refined_v1', create_ob_refined_strategy())
     
     # List all
     print("\n📚 Available strategies:")

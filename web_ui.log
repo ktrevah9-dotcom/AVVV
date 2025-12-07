@@ -1,422 +1,370 @@
-nohup: ignoring input
-Starting web server on http://127.0.0.1:5000
+Starting web server on http://0.0.0.0:5000
  * Serving Flask app 'web_ui'
  * Debug mode: on
-WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:5000
-Press CTRL+C to quit
+ * Running on http://10.0.2.132:5000
+[33mPress CTRL+C to quit[0m
  * Restarting with stat
  * Debugger is active!
- * Debugger PIN: 307-934-822
-Starting web server on http://127.0.0.1:5000
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:30:32] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:33:07] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:33:27] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: CL_F_daily
-======================================================================
-📊 Fetching CL_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       /workspaces/AVV/ichimoku_backtest.py:106: UserWarning:
-
-Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
-
-127.0.0.1 - - [06/Dec/2025 19:33:27] "GET /pair/CL_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for CL_F_daily:
-   Return: -99.44%
-   Max Drawdown: -99.87%
-   Win Rate: 25.00%
-   # Trades: 16
-   Exposure Time: 27.17%
-✅ Equity chart saved to CL_F_daily_equity.html
-✅ Chart saved to CL_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: NG_F_daily
-======================================================================
-📊 Fetching NG_F_daily from database...
-   Loaded 1259 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1208 rows after dropping NaN
-🎯 Running backtest with 1208 candles...
-Backtest.run:   0%|          | 0/1207 [00:00<?, ?bar/s]                                                       /home/codespace/.local/lib/python3.12/site-packages/backtesting/_stats.py:156: RuntimeWarning:
-
-divide by zero encountered in log
-
-127.0.0.1 - - [06/Dec/2025 19:33:28] "GET /pair/NG_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for NG_F_daily:
-   Return: -100.00%
-   Max Drawdown: -100.00%
-   Win Rate: 66.67%
-   # Trades: 3
-   Exposure Time: 4.97%
-✅ Equity chart saved to NG_F_daily_equity.html
-✅ Chart saved to NG_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: HG_F_daily
-======================================================================
-📊 Fetching HG_F_daily from database...
-   Loaded 1259 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1208 rows after dropping NaN
-🎯 Running backtest with 1208 candles...
-Backtest.run:   0%|          | 0/1207 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:33:28] "GET /pair/HG_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for HG_F_daily:
-   Return: -85.39%
-   Max Drawdown: -88.68%
-   Win Rate: 31.25%
-   # Trades: 16
-   Exposure Time: 10.51%
-✅ Equity chart saved to HG_F_daily_equity.html
-✅ Chart saved to HG_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: SI_F_daily
-======================================================================
-📊 Fetching SI_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:33:28] "GET /pair/SI_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for SI_F_daily:
-   Return: -80.28%
-   Max Drawdown: -94.80%
-   Win Rate: 35.29%
-   # Trades: 17
-   Exposure Time: 11.10%
-✅ Equity chart saved to SI_F_daily_equity.html
-✅ Chart saved to SI_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:36] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:43] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:49] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:54] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: CL_F_daily
-======================================================================
-📊 Fetching CL_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       /workspaces/AVV/ichimoku_backtest.py:106: UserWarning:
-
-Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
-
-127.0.0.1 - - [06/Dec/2025 19:34:55] "GET /pair/CL_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for CL_F_daily:
-   Return: -99.44%
-   Max Drawdown: -99.87%
-   Win Rate: 25.00%
-   # Trades: 16
-   Exposure Time: 27.17%
-✅ Equity chart saved to CL_F_daily_equity.html
-✅ Chart saved to CL_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: NG_F_daily
-======================================================================
-📊 Fetching NG_F_daily from database...
-   Loaded 1259 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1208 rows after dropping NaN
-🎯 Running backtest with 1208 candles...
-Backtest.run:   0%|          | 0/1207 [00:00<?, ?bar/s]                                                       /home/codespace/.local/lib/python3.12/site-packages/backtesting/_stats.py:156: RuntimeWarning:
-
-divide by zero encountered in log
-
-127.0.0.1 - - [06/Dec/2025 19:34:55] "GET /pair/NG_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for NG_F_daily:
-   Return: -100.00%
-   Max Drawdown: -100.00%
-   Win Rate: 66.67%
-   # Trades: 3
-   Exposure Time: 4.97%
-✅ Equity chart saved to NG_F_daily_equity.html
-✅ Chart saved to NG_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: HG_F_daily
-======================================================================
-📊 Fetching HG_F_daily from database...
-   Loaded 1259 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1208 rows after dropping NaN
-🎯 Running backtest with 1208 candles...
-Backtest.run:   0%|          | 0/1207 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:55] "GET /pair/HG_F_daily HTTP/1.1" 200 -
-
-✅ Backtest Results for HG_F_daily:
-   Return: -85.39%
-   Max Drawdown: -88.68%
-   Win Rate: 31.25%
-   # Trades: 16
-   Exposure Time: 10.51%
-✅ Equity chart saved to HG_F_daily_equity.html
-✅ Chart saved to HG_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: SI_F_daily
-======================================================================
-📊 Fetching SI_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:34:55] "GET /pair/SI_F_daily HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:15] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:16] "GET /chart/AUD_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/EUR_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/USD_CAD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/USD_JPY_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/AAPL_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/GBP_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:17] "GET /chart/MSFT_daily_equity.html HTTP/1.1" 304 -
-
-✅ Backtest Results for SI_F_daily:
-   Return: -80.28%
-   Max Drawdown: -94.80%
-   Win Rate: 35.29%
-   # Trades: 17
-   Exposure Time: 11.10%
-✅ Equity chart saved to SI_F_daily_equity.html
-✅ Chart saved to SI_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: GC_F_daily
-======================================================================
-📊 Fetching GC_F_daily from database...
-   Loaded 1258 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1207 rows after dropping NaN
-🎯 Running backtest with 1207 candles...
-Backtest.run:   0%|          | 0/1206 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 19:35:23] "GET /pair/GC_F_daily HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:26] "GET /chart/GC_F_daily_clean.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:26] "GET /chart/GC_F_daily_ichimoku.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:26] "GET /chart/GC_F_daily_equity.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/GBP_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/MSFT_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/USD_JPY_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/EUR_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/AAPL_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:35:59] "GET /chart/AUD_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:01] "GET /chart/USD_CAD_daily_equity.html HTTP/1.1" 304 -
-
-✅ Backtest Results for GC_F_daily:
-   Return: -49.71%
-   Max Drawdown: -66.15%
-   Win Rate: 36.36%
-   # Trades: 11
-   Exposure Time: 6.46%
-✅ Equity chart saved to GC_F_daily_equity.html
-✅ Chart saved to GC_F_daily_clean.html
-
-======================================================================
-Running Ichimoku Backtest: NG_F_daily
-======================================================================
-📊 Fetching NG_F_daily from database...
-   Loaded 1259 rows
-📈 Adding Ichimoku Cloud indicators...
-📈 Adding EMA trend filter (length=100)...
-📊 Creating Ichimoku + EMA signals...
-   1208 rows after dropping NaN
-🎯 Running backtest with 1208 candles...
-Backtest.run:   0%|          | 0/1207 [00:00<?, ?bar/s]                                                       /home/codespace/.local/lib/python3.12/site-packages/backtesting/_stats.py:156: RuntimeWarning:
-
-divide by zero encountered in log
-
-127.0.0.1 - - [06/Dec/2025 19:36:22] "GET /pair/NG_F_daily HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:36:23] "GET /chart/NG_F_daily_equity.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:36:23] "GET /chart/NG_F_daily_ichimoku.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:36:23] "GET /chart/NG_F_daily_clean.html HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/AUD_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/USD_CAD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/MSFT_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/GBP_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/AAPL_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/EUR_USD_daily_equity.html HTTP/1.1" 304 -
-127.0.0.1 - - [06/Dec/2025 19:36:50] "GET /chart/USD_JPY_daily_equity.html HTTP/1.1" 304 -
- * Detected change in '/workspaces/AVV/scripts/fix_commodities_index.py', reloading
-
-✅ Backtest Results for NG_F_daily:
-   Return: -100.00%
-   Max Drawdown: -100.00%
-   Win Rate: 66.67%
-   # Trades: 3
-   Exposure Time: 4.97%
-✅ Equity chart saved to NG_F_daily_equity.html
-✅ Chart saved to NG_F_daily_clean.html
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 22:30:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:30:59] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:01] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:31:51] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "GET /chart/EUR_USD_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:32:00] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/build_tasks.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
  * Restarting with stat
  * Debugger is active!
- * Debugger PIN: 307-934-822
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 22:36:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:36:38] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:36:39] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 22:40:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:40:20] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 22:44:40] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:44:50] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:44:56] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:03] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:14] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:33] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:33] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:33] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:33] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:41] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:41] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:52] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:45:52] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:46:00] "GET /strategy/rsi_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:46:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:46:58] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:46:59] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/ichimoku_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 22:53:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 22:53:20] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/ichimoku_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ichimoku_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 23:08:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:08:52] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:08:53] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/ichimoku_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 23:16:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:14] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:16:15] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+
+======================================================================
+Running Ichimoku Backtest: AAPL_daily
+======================================================================
+📊 Fetching AAPL_daily from database...
+   Loaded 100 rows
+📈 Adding Ichimoku Cloud indicators...
+📈 Adding EMA trend filter (length=100)...
+📊 Creating Ichimoku + EMA signals...
+   49 rows after dropping NaN
+🎯 Running backtest with 49 candles...
+Backtest.run:   0%|          | 0/48 [00:00<?, ?bar/s]                                                     127.0.0.1 - - [06/Dec/2025 23:21:11] "GET /pair/AAPL_daily HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:13] "GET /chart/AAPL_daily_clean.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:13] "GET /chart/AAPL_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:13] "GET /chart/AAPL_daily_ichimoku.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:26] "GET /strategy/ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:26] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:26] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:27] "GET /chart/NG_F_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:27] "GET /chart/HG_F_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:27] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:27] "GET /chart/GC_F_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:27] "GET /chart/SI_F_daily_equity.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:28] "[36mGET /chart/CL_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:28] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:28] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:28] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:28] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/GC_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/SI_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/NG_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/CL_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/HG_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:44] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:21:52] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+
+✅ Backtest Results for AAPL_daily:
+   Return: 0.00%
+   Max Drawdown: -0.00%
+   Win Rate: nan%
+   # Trades: 0
+   Exposure Time: 0.00%
+✅ Equity chart saved to AAPL_daily_equity.html
+✅ Chart saved to AAPL_daily_clean.html
+
+======================================================================
+Running Backtest: ichimoku
+======================================================================
+📈 Adding indicators...
+   📈 Adding Ichimoku Cloud indicators (T=9, K=26, B=52)
+   📊 Adding EMA trend filter (length=100)
+   ⚠️  Adding ATR for risk management (length=14)
+📊 Generating signals...
+   🎯 Generating Ichimoku signals (lookback=10, min_confirm=5)
+   4824 valid data points
+🎯 Running backtest...
+Backtest.run:   0%|          | 0/4823 [00:00<?, ?bar/s]                                                       
+✅ Backtest Results for ichimoku:
+   Return: -1.96%
+   Max Drawdown: -16.00%
+   Win Rate: 35.53%
+   # Trades: 76
+   Exposure Time: 19.07%
+
+======================================================================
+Running Backtest: ob_refined
+======================================================================
+📈 Adding indicators...
+   📊 Adding OB indicators (EMA=50, ATR=14)
+📊 Generating signals...
+   🎯 Generating OB signals
+   4999 valid data points
+🎯 Running backtest...
+Backtest.run:   0%|          | 0/4998 [00:00<?, ?bar/s]                                                       127.0.0.1 - - [06/Dec/2025 23:22:19] "GET /compare?pair=EUR_USD_daily&strategies=ichimoku_v1&strategies=ob_refined_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:22:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:22:30] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+
+✅ Backtest Results for ob_refined:
+   Return: -6.35%
+   Max Drawdown: -35.05%
+   Win Rate: 35.39%
+   # Trades: 243
+   Exposure Time: 66.23%
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 23:24:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:24:32] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:24:33] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/ichimoku_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/ob_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 23:39:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:39:10] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:10] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:10] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:11] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:11] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:11] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:39:11] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:15] "GET /strategy/ichimoku_v1 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/SI_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/HG_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/NG_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:16] "[36mGET /chart/CL_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:17] "[36mGET /chart/GC_F_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:40:36] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/EUR_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/GBP_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/USD_JPY_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/AUD_USD_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/AAPL_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/MSFT_daily_equity.html HTTP/1.1[0m" 304 -
+127.0.0.1 - - [06/Dec/2025 23:46:49] "[36mGET /chart/USD_CAD_daily_equity.html HTTP/1.1[0m" 304 -
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+✅ Registered strategy: ichimoku_v1
+✅ Registered strategy: rsi_v1
+✅ Registered strategy: ob_refined_v1
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+ * Detected change in '/workspaces/AVVV/web_ui.py', reloading
+Starting web server on http://0.0.0.0:5000
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 937-315-607
+127.0.0.1 - - [06/Dec/2025 23:54:34] "[33mGET / HTTP/1.1[0m" 404 -

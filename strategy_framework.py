@@ -297,23 +297,64 @@ def run_backtest_with_strategy(
         commission=commission,
         exclusive_orders=True
     )
+
+    # Run once with the provided parameters and prefer that result.
+    # Some versions of `backtesting` return different stats objects from
+    # `run()` vs `optimize()`. To keep behavior stable across versions,
+    # call `run()` and fall back to `optimize()` only if necessary.
+    try:
+        run_stats = bt.run(atr_mult_sl=atr_mult_sl, rr_mult_tp=rr_mult_tp)
+    except Exception:
+        # If run fails for some reason, let optimize attempt (legacy behavior)
+        run_stats = None
+
+    stats = None
+    if run_stats is not None:
+        stats = run_stats
+    else:
+        try:
+            stats = bt.optimize(
+                atr_mult_sl=[atr_mult_sl],
+                rr_mult_tp=[rr_mult_tp],
+                maximize='Return [%]',
+                constraint=None,
+                verbose=False
+            )
+        except Exception:
+            # Last resort: run without passing params
+            stats = bt.run()
     
-    # Set strategy parameters
-    bt.run(atr_mult_sl=atr_mult_sl, rr_mult_tp=rr_mult_tp)
-    stats = bt.optimize(
-        atr_mult_sl=[atr_mult_sl],
-        rr_mult_tp=[rr_mult_tp],
-        maximize='Return [%]',
-        constraint=None,
-        verbose=False
-    )
-    
+    # Normalize stats object to a dict-like mapping for robust access
+    stat_map = {}
+    if hasattr(stats, '_stats'):
+        stat_map = getattr(stats, '_stats')
+    elif hasattr(stats, 'stats'):
+        stat_map = getattr(stats, 'stats')
+    else:
+        try:
+            # Stats may be a pandas Series or dict-like
+            stat_map = dict(stats)
+        except Exception:
+            stat_map = {}
+
     print(f"\n✅ Backtest Results for {strategy.name}:")
-    print(f"   Return: {stats._stats['Return [%]']:.2f}%")
-    print(f"   Max Drawdown: {stats._stats['Max. Drawdown [%]']:.2f}%")
-    print(f"   Win Rate: {stats._stats['Win Rate [%]']:.2f}%")
-    print(f"   # Trades: {int(stats._stats['# Trades'])}")
-    print(f"   Exposure Time: {stats._stats['Exposure Time [%]']:.2f}%")
+    def fmt(k):
+        v = stat_map.get(k)
+        try:
+            return f"{v:.2f}" if v is not None else "N/A"
+        except Exception:
+            return str(v)
+
+    print(f"   Return: {fmt('Return [%]')}%")
+    print(f"   Max Drawdown: {fmt('Max. Drawdown [%]')}%")
+    print(f"   Win Rate: {fmt('Win Rate [%]')}%")
+    trades_count = stat_map.get('# Trades') or stat_map.get('Trades') or 0
+    try:
+        trades_count = int(trades_count)
+    except Exception:
+        trades_count = 0
+    print(f"   # Trades: {trades_count}")
+    print(f"   Exposure Time: {fmt('Exposure Time [%]')}%")
     
     return stats, df, bt
 

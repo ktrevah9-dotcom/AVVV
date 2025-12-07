@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strategy - {{ strategy_id }}</title>
+  <style>
+    .tab-nav { display:flex; gap:12px; margin-bottom:18px; }
+    .tab-btn { padding:10px 18px; border-radius:6px; border:none; background:#f0f0f0; cursor:pointer; }
+    .tab-btn.active { background:linear-gradient(135deg,#667eea,#764ba2); color:white; }
+    .tab-content { display:none; }
+    .tab-content.active { display:block; }
+    .container { max-width:1100px; margin:20px auto; padding:18px; }
+    .back-link { display:inline-block; margin-top:12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Strategy: {{ strategy_id }}</h1>
+      <p style="color:#666; margin-top:6px;">Browse per-asset-class summaries for this strategy.</p>
+    </header>
+
+    <div style="margin-top:12px; display:flex; align-items:center; justify-content:space-between; gap:12px;">
+      <div>
+        <a href="/" class="back-link">← Back to Dashboard</a>
+        <a href="/strategy/ichimoku_v1" class="btn secondary" style="margin-left:12px;">Ichimoku</a>
+        <a href="/strategy/ob_refined_v1" class="btn secondary" style="margin-left:8px;">OB Refined</a>
+      </div>
+      <div>
+        {% if forex_csv %}<a href="/chart/{{ forex_csv }}" class="btn secondary" style="margin-right:8px;">Download Forex CSV</a>{% endif %}
+        {% if stock_csv %}<a href="/chart/{{ stock_csv }}" class="btn secondary" style="margin-right:8px;">Download Stock CSV</a>{% endif %}
+        {% if commodity_csv %}<a href="/chart/{{ commodity_csv }}" class="btn secondary">Download Commodity CSV</a>{% endif %}
+      </div>
+    </div>
+
+    <div style="margin-top:18px;">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="forex">Forex</button>
+        <button class="tab-btn" data-tab="stock">Stocks</button>
+        <button class="tab-btn" data-tab="commodity">Commodities</button>
+      </div>
+
+      <div id="tab-forex" class="tab-content active">
+        <h3>Forex Backtest Results</h3>
+        {{ forex_table|safe }}
+      </div>
+      <div id="tab-stock" class="tab-content">
+        <h3>Stock Backtest Results</h3>
+        {{ stock_table|safe }}
+      </div>
+      <div id="tab-commodity" class="tab-content">
+        <h3>Commodity Backtest Results</h3>
+        {{ commodity_table|safe }}
+      </div>
+      <div style="margin-top:12px; font-size:0.9em; color:#666;">
+        {% if ob_stock_csv or ob_commodity_csv %}
+          <strong>Per-Strategy OB CSVs:</strong>
+          {% if ob_stock_csv %}<a href="/chart/{{ ob_stock_csv }}" class="btn secondary" style="margin-left:8px;">OB Stocks CSV</a>{% endif %}
+          {% if ob_commodity_csv %}<a href="/chart/{{ ob_commodity_csv }}" class="btn secondary" style="margin-left:8px;">OB Commodities CSV</a>{% endif %}
+        {% endif %}
+      </div>
+    </div>
+
+    <hr>
+    <p><a href="/" class="back-link">← Back to Dashboard</a></p>
+  </div>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        document.querySelectorAll('.tab-btn').forEach(x=>x.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(x=>x.classList.remove('active'));
+        b.classList.add('active');
+        var t = b.getAttribute('data-tab');
+        document.getElementById('tab-' + t).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
